@@ -2151,10 +2151,12 @@ group by 2, 3 order by 1 desc
 ;
  count | bulk_result | rowbyrow_result 
 -------+-------------+-----------------
-   144 | XX001       | true
-    93 | XX001       | XX001
-    54 | true        | true
-    24 | 08P01       | 08P01
+   296 | XX001       | XX001
+    44 | XX000       | XX000
+    25 | 08P01       | 08P01
+    14 | XX001       | XX000
+     1 | false       | false
+     1 | true        | true
 
 \set algo deltadelta
 \set type int8
@@ -2166,11 +2168,12 @@ group by 2, 3 order by 1 desc
 ;
  count | bulk_result | rowbyrow_result 
 -------+-------------+-----------------
-   108 | XX001       | XX001
-    69 | true        | true
-    68 | XX001       | true
-    13 | 08P01       | 08P01
-     1 | false       | false
+   224 | XX001       | XX001
+    45 | XX000       | XX000
+    15 | 08P01       | 08P01
+     3 | XX001       | XX000
+     2 | false       | false
+     1 | true        | true
 
 \set algo array
 \set type text
@@ -2199,13 +2202,15 @@ group by 2, 3 order by 1 desc
 ;
  count | bulk_result | rowbyrow_result 
 -------+-------------+-----------------
-    84 | XX001       | XX001
-    13 | XX001       | true
-     5 | 08P01       | 08P01
+    99 | XX001       | XX001
+     8 | 08P01       | 08P01
+     8 | 22021       | 22021
+     8 | XX001       | XX000
      5 | true        | true
-     4 | 22021       | 22021
-     1 | 3F000       | 3F000
+     2 | XX001       | true
+     2 | true        | XX001
      1 | false       | false
+     1 | 3F000       | 3F000
 
 \set algo bool
 \set type bool
