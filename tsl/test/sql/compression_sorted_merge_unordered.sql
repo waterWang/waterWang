@@ -1070,3 +1070,4 @@ RESET timescaledb.debug_require_batch_sorted_merge;
 
 RESET enable_seqscan;
 RESET enable_bitmapscan;
+RESET enable_indexscan;
